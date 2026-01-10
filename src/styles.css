@@ -2,6 +2,34 @@
 body {
   font-family: 'Quicksand', Arial, sans-serif;
   color: #0F172A;
+  font-size: 1.1rem;
+}
+
+/* Increase font size further on larger screens */
+@media (min-width: 992px) {
+  body {
+    font-size: 1.15rem;
+  }
+  p {
+    font-size: 1.15rem;
+    line-height: 1.7;
+  }
+  .lead {
+    font-size: 1.35rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  body {
+    font-size: 1.2rem;
+  }
+  p {
+    font-size: 1.2rem;
+    line-height: 1.75;
+  }
+  .lead {
+    font-size: 1.4rem;
+  }
 }
 
 .page-bg {
