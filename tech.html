@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Technology</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&family=Pacifico&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+
+<body class="page-bg text-body" style="font-family: 'Quicksand', Arial, sans-serif;">
+  <a href="#main-content" class="visually-hidden skip-link bg-white text-success p-2 rounded">Skip to main content</a>
+  <nav class="navbar navbar-expand-md p-3"
+    style="font-family: 'Pacifico', cursive; background: rgba(110, 231, 183, 0.9); color: #065f46;" role="navigation"
+    aria-label="Main navigation">
+    <div class="container-fluid">
+      <div class="navbar-brand h2 mb-0 d-flex align-items-center gap-2">
+        <img src="images/WhatsApp Image 2025-04-25 at 19.13.20_2d6bd19b.jpg" alt="Liz" class="rounded-circle" style="width: 50px; height: 50px; object-fit: cover;">
+        <span>Elizabeth Kennard</span>
+      </div>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">Biography</a></li>
+          <li class="nav-item"><a href="archaeology.html" class="nav-link">Archaeology</a></li>
+          <li class="nav-item"><a href="tech.html" class="nav-link" aria-current="page">Technology</a></li>
+          <li class="nav-item"><a href="bibliography.html" class="nav-link">Bibliography</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- <div>
+    <img src="images/tech/tech-hero.png" alt="Technology" class="w-100 d-block">
+  </div> -->
+  <main id="main-content" class="p-2 p-md-3" tabindex="-1">
+    <div class="bg-light bg-opacity-75 p-3 p-md-4 mb-2">
+      <h1 class="display-5 fw-bold mb-2" style="font-family: 'Pacifico', cursive; color: #15803d;">My Technological Journey</h1>
+    </div>
+
+    <section class="mb-5">
+      <div class="bg-white bg-opacity-80 p-2 p-md-3 rounded mb-4">
+        <p>
+          I've been interested in computers for as long as I can remember. Even before I
+          understood much about how they worked, I was drawn to the logic behind them and
+          the sense of possibility they offered. Building PCs eventually became a hobby,
+          and I've always enjoyed the process of choosing components, putting everything
+          together, and seeing a system come to life.
+        </p>
+        <p>
+          ICT was always one of my favourite subjects at school, so I carried it through
+          GCSE and A-levels. I was especially drawn to the practical side of it—working out
+          how systems fit together, troubleshooting problems, and understanding the logic
+          behind networks and software. When I went on to study Archaeology at university,
+          I looked for ways to bring those interests with me. GIS became the obvious bridge.
+          Being able to map and visualise spatial data opened up new ways of understanding
+          sites, and I spent a lot of time experimenting with different approaches to
+          presenting archaeological information.
+        </p>
+        <p>
+          Outside of formal study, I've kept up a range of technical hobbies. PC gaming
+          nudged me deeper into hardware performance and optimisation, and I've spent time
+          working with 3D printing and CAD design. Turning a digital model into a physical
+          object comes with its own set of challenges, calibration, material behaviour,
+          structural strength, and I've learned a lot through trial, error, and the
+          occasional failed print. Projects have ranged from small decorative pieces to
+          practical items that get used around the house.
+        </p>
+        <p>
+          More recently, I completed the Code Institute's AI - Augmented Full Stack
+          Developer Bootcamp. It covered the foundations of web development (HTML, CSS,
+          JavaScript), backend technologies (Python, SQL), and an introduction to machine
+          learning. The practical projects, building portfolio sites, creating interactive
+          applications, and experimenting with AI tools helped me bring together skills I'd
+          picked up over the years. Working with others also gave me a better sense of how
+          different people approach the same technical challenges.
+        </p>
+        <p>
+          For me, technology and archaeology have always complemented each other. Both rely
+          on systematic thinking, careful recording, and a willingness to explore different
+          approaches when something doesn't quite work as expected. I enjoy sharing what I
+          learn and trying out new tools, whether that's software for analysing data or a
+          new method for fine tuning a 3D printer.
+        </p>
+      </div>
+    </section>
+    
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <section>
+          <h2 class="h5 fw-semibold mb-2">My Tech Stack</h2>
+          <ul class="mb-0">
+            <li>HTML5, CSS3, Bootstrap CSS, Tailwind CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+            <li>PostgreSQL & SQLite</li>
+            <li>Git & GitHub</li>
+            <li>ArcGIS</li>
+            <li>AutoCAD, TinkerCAD, OpenSCAD</li>
+            <li>Microsoft Office Suite</li>
+            <li>Online tools (Zoom, Teams, Google Meet)</li>
+          </ul>
+        </section>
+      </div>
+      <div class="col-lg-8">
+        <section>
+          <h2 class="h5 fw-semibold mb-2 text-center">GitHub Projects</h2>
+          <div id="projectsCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators" id="projects-indicators"></div>
+            <div class="carousel-inner" id="projects-list"></div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#projectsCarousel" data-bs-slide="prev" style="width: 5%; filter: invert(1);">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#projectsCarousel" data-bs-slide="next" style="width: 5%; filter: invert(1);">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="src/projects.js"></script>
+  <script src="src/main.js"></script>
+  <footer class="bg-white bg-opacity-80 text-center py-4 mt-4 border-top small text-muted" role="contentinfo">
+    <div class="d-flex justify-content-center align-items-center gap-3 mb-2">
+      <a href="https://www.linkedin.com/in/liz-kennard/" target="_blank" rel="noopener" aria-label="LinkedIn"
+        class="text-decoration-none text-reset">
+        <svg xmlns="http://www.w3.org/2000/svg" class="inline w-6 h-6" fill="currentColor" viewBox="0 0 24 24"
+          aria-hidden="true">
+          <path
+            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.268c-.966 0-1.75-.784-1.75-1.75s.784-1.75 1.75-1.75 1.75.784 1.75 1.75-.784 1.75-1.75 1.75zm15.5 11.268h-3v-5.604c0-1.337-.025-3.063-1.868-3.063-1.868 0-2.154 1.459-2.154 2.967v5.7h-3v-10h2.881v1.367h.041c.401-.761 1.379-1.563 2.841-1.563 3.039 0 3.6 2.001 3.6 4.601v5.595z" />
+        </svg>
+      </a>
+      <a href="https://github.com/lizkennard/" target="_blank" rel="noopener" aria-label="GitHub"
+        class="text-decoration-none text-reset">
+        <svg xmlns="http://www.w3.org/2000/svg" class="inline w-6 h-6" fill="currentColor" viewBox="0 0 24 24"
+          aria-hidden="true">
+          <path
+            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+        </svg>
+      </a>
+    </div>
+    <p class="mb-0">&copy; 2025 Elizabeth Kennard. Built with Bootstrap and curiosity.</p>
+  </footer>
+</body>
+
+</html>

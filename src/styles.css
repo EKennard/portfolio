@@ -1,0 +1,33 @@
+/* Custom styles for your portfolio (Bootstrap + small overrides) */
+body {
+  font-family: 'Quicksand', Arial, sans-serif;
+  color: #0F172A;
+}
+
+.page-bg {
+  background: linear-gradient(135deg, #ECFDF5 0%, #EFF6FF 50%, #F7FEE7 100%);
+  min-height: 100vh;
+}
+
+nav {
+  color: #065f46;
+}
+
+.site-card {
+  background-color: #fff;
+  border-radius: 0.5rem;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  border: 2px solid rgba(0,0,0,0.03);
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+.site-card:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(0,0,0,0.08); }
+
+.avatar { width: 88px; height: 88px; font-size: 2rem; }
+.rounded-circle { border-radius: 50% !important; }
+
+/* Skip link visible on focus */
+.skip-link { position: absolute; left: -9999px; top: -9999px; }
+.skip-link:focus { position: fixed; left: 1rem; top: 1rem; z-index: 1050; }
+
+/* Small utility for gap in footer */
+.gap-3 { gap: 1rem; }
